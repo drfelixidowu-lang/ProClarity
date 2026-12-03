@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">ProClarity</string>
+    <string name="brand_full_name">ProClarity Global</string>
+    <string name="brand_tagline">Career Intelligence &amp; Strategic Advisory</string>
+
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_intake">Intake</string>
+    <string name="nav_assess">Assess</string>
+    <string name="nav_tracker">Tracker</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_survey">Outcomes</string>
+    <string name="nav_copilot">Copilot</string>
+    <string name="nav_sponsor_dashboard">Impact</string>
+    <string name="nav_recommender">Recommender</string>
+    <string name="nav_playbooks">Playbooks</string>
+    <string name="nav_sponsor">Sponsor</string>
+
+    <string name="vault_title">Deliverable Vault</string>
+    <string name="survey_title">Outcome Survey</string>
+    <string name="copilot_title">Practitioner Copilot</string>
+    <string name="sponsor_dashboard_title">Cohort Impact</string>
+
+    <string name="catalog_hero_title">Executive Clarity, Quantified</string>
+    <string name="catalog_hero_subtitle">Psychometric career positioning, specialist dossiers, corporate compliance &amp; cohort sponsorships.</string>
+    <string name="catalog_search_hint">Search tiers, deliverables, CAC, NRS…</string>
+
+    <string name="recommender_title">Tier Recommender</string>
+    <string name="recommender_subtitle">Answer 3 quick calibration signals for an exact tier &amp; module prescription.</string>
+
+    <string name="playbooks_title">Sector Playbooks</string>
+    <string name="playbooks_subtitle">Industry-specific regulatory, talent, and leadership blueprints across Nigeria &amp; global corridors.</string>
+    <string name="playbooks_search_hint">Filter sector, compliance, or corridor…</string>
+
+    <string name="sponsor_title">Sponsor Impact Calculator</string>
+    <string name="sponsor_subtitle">Model cohort investments across Individual Tiers and Institutional Workshops in real time.</string>
+    <string name="sponsor_request_mou">Request Cohort MOU</string>
+    <string name="sponsor_mou_dialog_title">Request Cohort MOU</string>
+    <string name="sponsor_mou_submit">Generate &amp; Review MOU Brief</string>
+    <string name="sponsor_mou_share">Share MOU Brief</string>
+    <string name="sponsor_mou_reset">Reset Counters</string>
+
+    <string name="ndpa_gate_title">NDPA 2023 Consent &amp; Data Protection</string>
+    <string name="ndpa_gate_subtitle">Explicit consent under Nigeria Data Protection Act 2023 is required before accessing ProClarity Global tools.</string>
+    <string name="ndpa_primary_consent_label">I consent under NDPA 2023 to ProClarity Global processing my career profile, CV, and psychometric data.</string>
+    <string name="ndpa_outcome_consent_label">Optional: Allow anonymised 90-day &amp; 6-month career impact follow-up surveys.</string>
+    <string name="ndpa_consent_required_error">Please accept the mandatory NDPA 2023 data processing consent above to continue.</string>
+    <string name="ndpa_accept_cta">Accept NDPA 2023 Notice &amp; Continue</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ProClarity",
+  "description": "ProClarity Global service catalog, tier recommender, sector playbook explorer, and interactive sponsor impact calculator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
